@@ -1,0 +1,53 @@
+[
+  {
+    "id": "351e8fc0-f6c0-4289-98b9-615fa4a3dd9c",
+    "email": "mohammadfurqan760@gmail.com",
+    "name": "mohammadfurqan760",
+    "role": "user",
+    "createdAt": "2025-08-18T14:25:09.290Z",
+    "lastLoginAt": "2025-08-20T10:23:37.120Z",
+    "profile": {}
+  },
+  {
+    "id": "776b1a31-a2c3-4a9f-a41f-2b510f729e98",
+    "email": "furqanshariff2@gmail.com",
+    "name": "furqanshariff2",
+    "role": "admin",
+    "createdAt": "2025-08-18T14:26:29.309Z",
+    "lastLoginAt": "2025-08-20T10:29:48.760Z",
+    "profile": {}
+  },
+  {
+    "id": "70e69a8f-d639-4d40-9d8c-c3919b1719d2",
+    "email": "digixhive@gmail.com",
+    "name": "digixhive",
+    "role": "user",
+    "createdAt": "2025-08-19T11:40:14.143Z",
+    "lastLoginAt": "2025-08-19T11:40:14.143Z"
+  },
+  {
+    "id": "2e9edf3a-6da7-4948-9c56-4b62572c0271",
+    "email": "bpavankumar427@gmail.com",
+    "name": "bpavankumar427",
+    "role": "user",
+    "createdAt": "2025-08-19T13:39:58.491Z",
+    "lastLoginAt": "2025-08-19T13:39:58.491Z"
+  },
+  {
+    "id": "ab8ba04d-43f1-426f-9f07-9130966a3dd7",
+    "email": "jastarjash80@gmail.com",
+    "name": "Jashwanth",
+    "role": "admin",
+    "createdAt": "2025-08-20T12:08:33.515Z",
+    "lastLoginAt": null,
+    "profile": {}
+  },
+  {
+    "id": "f972eb48-dbe2-49fe-b974-c986ef477e52",
+    "email": "bhanushgowda555@gmail.com",
+    "name": "bhanushgowda555",
+    "role": "user",
+    "createdAt": "2025-08-20T14:03:36.586Z",
+    "lastLoginAt": "2025-08-20T14:03:36.587Z"
+  }
+]
